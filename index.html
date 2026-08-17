@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private SaaS Boardroom — Premium</title>
+<style>
+  :root{
+    --bg:#0b0b0c;
+    --panel:#161616;
+    --panel-border:#2a2a2a;
+    --gold:#d4af37;
+    --gold-soft:#e8cf7a;
+    --text:#f2f2f0;
+    --text-dim:#a8a8a4;
+    --green:#3ddc84;
+    --red:#ff6b6b;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    line-height:1.55;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header.hero{
+    padding:72px 0 48px;
+    text-align:center;
+    border-bottom:1px solid var(--panel-border);
+  }
+  .badge{
+    display:inline-block;
+    border:1px solid var(--gold);
+    color:var(--gold-soft);
+    font-size:12px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    padding:6px 14px;
+    border-radius:999px;
+    margin-bottom:20px;
+  }
+  h1{
+    font-size:40px;
+    margin:0 0 16px;
+    font-weight:700;
+    letter-spacing:-0.01em;
+  }
+  h1 span{color:var(--gold-soft)}
+  .subhead{
+    font-size:19px;
+    color:var(--text-dim);
+    max-width:640px;
+    margin:0 auto 32px;
+  }
+  .price-row{
+    display:flex;
+    align-items:baseline;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:28px;
+  }
+  .price{font-size:44px;font-weight:800;color:var(--gold-soft)}
+  .price-note{color:var(--text-dim);font-size:14px}
+  .cta{
+    display:inline-block;
+    background:var(--gold);
+    color:#141414;
+    font-weight:700;
+    font-size:17px;
+    padding:16px 40px;
+    border-radius:8px;
+    text-decoration:none;
+    border:none;
+    cursor:pointer;
+  }
+  .cta:hover{background:var(--gold-soft)}
+  .microcopy{
+    display:block;
+    margin-top:14px;
+    color:var(--text-dim);
+    font-size:13px;
+  }
+  section{padding:56px 0;border-bottom:1px solid var(--panel-border)}
+  section h2{
+    font-size:26px;
+    margin:0 0 28px;
+    text-align:center;
+  }
+  .shot{
+    width:100%;
+    border-radius:10px;
+    border:1px solid var(--panel-border);
+    display:block;
+    margin-bottom:48px;
+  }
+  .shot:last-child{margin-bottom:0}
+  .shot-caption{
+    text-align:center;
+    color:var(--text-dim);
+    font-size:14px;
+    margin:-32px 0 48px;
+  }
+  .features{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+  }
+  .feature{
+    background:var(--panel);
+    border:1px solid var(--panel-border);
+    border-radius:10px;
+    padding:22px;
+  }
+  .feature h3{
+    margin:0 0 8px;
+    font-size:16px;
+    color:var(--gold-soft);
+  }
+  .feature p{margin:0;color:var(--text-dim);font-size:14px}
+  .compare{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+  }
+  .compare .col{
+    background:var(--panel);
+    border:1px solid var(--panel-border);
+    border-radius:10px;
+    padding:24px;
+  }
+  .compare .col.paid{border-color:var(--gold)}
+  .compare h4{margin:0 0 14px;font-size:16px}
+  .compare ul{margin:0;padding-left:18px;color:var(--text-dim);font-size:14px}
+  .compare ul li{margin-bottom:8px}
+  .trust{
+    text-align:center;
+    color:var(--text-dim);
+    font-size:14px;
+  }
+  .trust strong{color:var(--text)}
+  footer{
+    padding:40px 0 60px;
+    text-align:center;
+    color:var(--text-dim);
+    font-size:13px;
+  }
+  @media (max-width:640px){
+    h1{font-size:30px}
+    .features,.compare{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">Private &amp; Offline · No Subscription</span>
+    <h1>The Executive <span>SaaS Boardroom</span><br>For Founders Who Run On Real Numbers</h1>
+    <p class="subhead">
+      Import your real revenue and customer exports. Get one private cockpit —
+      revenue, churn, pricing, customers, forecast and decisions — running locally,
+      no data ever leaves your machine.
+    </p>
+    <div class="price-row">
+      <span class="price">$497</span>
+      <span class="price-note">one-time payment</span>
+    </div>
+    <a href="#buy" class="cta">Get Private SaaS Boardroom</a>
+    <span class="microcopy">One-time purchase · Lifetime access · Works offline</span>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Your Real Numbers, One Private Cockpit</h2>
+    <img class="shot" src="1-1-boardroom.png" alt="Boardroom overview dashboard">
+    <p class="shot-caption">The Boardroom — MRR, growth, churned revenue and your next best move, at a glance.</p>
+    <img class="shot" src="2-2-revenue.png" alt="Revenue room">
+    <p class="shot-caption">Revenue Room — gross, net, MRR breakdown, expansion &amp; contraction.</p>
+    <img class="shot" src="3-3-churn.png" alt="Churn room">
+    <p class="shot-caption">Churn Room — cohort analysis, retention curves, risk scores.</p>
+    <img class="shot" src="4-4-forecast.png" alt="Forecast room">
+    <p class="shot-caption">Forecast Room — rolling projections based on your actual trend, not guesses.</p>
+    <img class="shot" src="5-5-reports.png" alt="Reports">
+    <p class="shot-caption">Exportable, board-ready PDF reports — built from your real imported data.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What You Get</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Real CSV Import</h3>
+        <p>Import exports directly from Lemon Squeezy, Stripe, Paddle, Gumroad, or any custom CSV. All processing happens locally in your browser.</p>
+      </div>
+      <div class="feature">
+        <h3>Revenue, Churn &amp; Pricing Rooms</h3>
+        <p>Dedicated views for MRR/ARR trends, cohort retention, refund rate, and pricing scenario testing.</p>
+      </div>
+      <div class="feature">
+        <h3>Customer Intelligence</h3>
+        <p>ARPU, customer LTV, active customer count and per-customer revenue, computed from your actual transactions.</p>
+      </div>
+      <div class="feature">
+        <h3>Rolling Forecast</h3>
+        <p>Forward-looking projections that update automatically as you import fresh data.</p>
+      </div>
+      <div class="feature">
+        <h3>Decision Log</h3>
+        <p>Contextual "next best move" recommendations generated from the patterns in your own numbers.</p>
+      </div>
+      <div class="feature">
+        <h3>Full PDF Boardroom Reports</h3>
+        <p>Export board-ready reports in one click — no formatting, no spreadsheet gymnastics.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Free Snapshot vs. The Full Boardroom</h2>
+    <div class="compare">
+      <div class="col">
+        <h4>SaaS CEO Snapshot (Free)</h4>
+        <ul>
+          <li>Manual health estimate</li>
+          <li>Approximate score</li>
+          <li>General recommendations</li>
+          <li>No data import</li>
+        </ul>
+      </div>
+      <div class="col paid">
+        <h4>💎 Private SaaS Boardroom ($497)</h4>
+        <ul>
+          <li>Real CSV import</li>
+          <li>Revenue, churn &amp; pricing rooms</li>
+          <li>Customer intelligence</li>
+          <li>Rolling forecast</li>
+          <li>Decision log</li>
+          <li>Full PDF boardroom reports</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="buy" style="text-align:center">
+  <div class="wrap">
+    <h2>Get Private SaaS Boardroom</h2>
+    <div class="price-row">
+      <span class="price">$497</span>
+      <span class="price-note">one-time payment · lifetime access</span>
+    </div>
+    <a href="#" class="cta">Buy Now — Secure Checkout</a>
+    <p class="trust">
+      <strong>Private &amp; offline.</strong> Your data never leaves your machine.
+      No subscription, ever.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Private SaaS Boardroom — Premium · NeatlyHQ
+  </div>
+</footer>
+
+</body>
+</html>
